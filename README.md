@@ -9,7 +9,7 @@ Este é o meu site de portfólio pessoal onde apresento meus **projetos**, **hab
 
 ## Demonstração ao Vivo 🚀
 
-Você pode ver o site ao vivo aqui: [Demonstração ao Vivo]([link](https://guitxc.github.io/portofolio-gui/))
+Você pode ver o site ao vivo aqui: [Demonstração ao Vivo](https://guitxc.github.io/portofolio-gui/)
 
 ---
 
