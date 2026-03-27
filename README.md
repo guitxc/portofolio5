@@ -1,5 +1,3 @@
-![Portfolio Screenshot](images\projeto3.png)
-
 ---
 
 # Meu Site Portfólio!
@@ -11,7 +9,7 @@ Este é o meu site de portfólio pessoal onde apresento meus **projetos**, **hab
 
 ## Demonstração ao Vivo 🚀
 
-Você pode ver o site ao vivo aqui: [Demonstração ao Vivo](link)
+Você pode ver o site ao vivo aqui: [Demonstração ao Vivo]([link](https://guitxc.github.io/portofolio-gui/))
 
 ---
 
@@ -83,7 +81,7 @@ portfolio4/
 ## 📬 Contact
 
 - Email: guisandolidna@gmail.com   
-- Location: São Paulo, Brasil  
+- Localização: São Paulo, Brasil  
 - LinkedIn: [LinkedIn](www.linkedin.com/in/guisandoli)  
 - GitHub: [GitHub](https://github.com/guitxc)
 ---
