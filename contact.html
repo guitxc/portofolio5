@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:wght@300..800&family=Playfair+Display:wght@400..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Unbounded:wght@200..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Guilherme</title>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h3><span>G</span>uilherme <span>S</span>andoli</h3>
+        </div>
+<div class="menu-toggle" id="menu-toggle">
+    <i class="fa-solid fa-bars"></i>
+</div>
+
+        <ul class="header-list">
+            <li><a href="index.html" class="fade-link" data-link>Inicio</a></li>
+            <li><a href="about.html" class="fade-link" data-link>Sobre</a></li>
+            <li><a href="project.html" class="fade-link" data-link>Projetos</a></li>
+            <li><a href="contact.html" class="fade-link" data-link>Contato</a></li>
+        </ul>
+        <ul class="header-list-icon">
+            <li><a href="#"><i class="fa-brands fa-github"></i></a></li>
+            <li><a href="#"><i class="fa-brands fa-linkedin-in"></i></a></li>
+        </ul>
+    </header>
+    <div class="slide-menu" id="slide-menu">
+    <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="about.html">Sobre</a></li>
+        <li><a href="project.html">Projetos</a></li>
+        <li><a href="contact.html">Contato</a></li>
+    </ul>
+</div>
+
+    <section class="contact">
+        <h3>Me contate <i class="fa-regular fa-message"></i></h3>
+ <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>guisandolidna@gmail.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <p>11989389110</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>São Paulo, Brasil</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <p>Segunda a Sexta - 8:00 às 20:00</p>
+                    </div>
+                    <div class="social-links-contact">
+                        <a href="https://www.linkedin.com/in/guisandoli" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/guitxc" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://wa.me/5511989389110" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" action="mailto:guisandolidna@gmail.com?subject=Mensagem do Portfólio" method="POST" enctype="text/plain">
+                    <div class="form-group">
+                        <input type="text" name="nome" placeholder="Seu Nome" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Seu Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" name="assunto" placeholder="Assunto" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="mensagem" placeholder="Sua Mensagem" rows="6" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Mande uma mensagem</button>
+                </form>
+            </div>
+        </div>
+
+    </section>
+    <script src="main.js"></script>
+</body>
+</html>
