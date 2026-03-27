@@ -1,4 +1,4 @@
-![Portfolio Screenshot](portofolio5\images\projeto3.png)
+![Portfolio Screenshot](images\projeto3.png)
 
 ---
 
